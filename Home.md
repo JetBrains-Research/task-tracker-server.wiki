@@ -6,4 +6,4 @@ A server for the [Coding Assistant](https://github.com/JetBrains-Research/codetr
 
 ## Documentation
 
-**Todo**
+- [API](https://github.com/nbirillo/coding-assistant-server/wiki/API)
