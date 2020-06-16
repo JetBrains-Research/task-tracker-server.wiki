@@ -1,1 +1,12 @@
-**Todo**
+## Description
+
+The default local base url is `localhost:3000` for the server and `localhost:27017` for the database.
+
+## API
+
+Available models:
+- **Task**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Task).
+- **Data item**. See API documentation.
+- **Activity tracker item**. See API documentation.
+
+**Todo: add documentation**
