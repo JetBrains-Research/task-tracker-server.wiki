@@ -5,6 +5,7 @@
 - [Routes](#routes)
   - [Create a gender](#create-a-gender)
   - [Get all genders](#get-all-genders)
+  - [Get the gender](#get-the-gender)
   - [Delete the gender](#delete-the-gender)
   
  
@@ -106,7 +107,7 @@ Empty body.
 
 #### Response
 
-List of the gender. Each gender has the public fields of the gender model.
+List of the genders. Each gender has the public fields of the gender model.
 
 ---
 
