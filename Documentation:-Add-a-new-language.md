@@ -34,12 +34,26 @@ To add _a new language_ to do the following steps:
 
 ## Gender
 
-**Todo**
+To add _a new language_ to do the following steps:
+
+1. Add a new language to the `LANGUAGES` variable from the [const file](https://github.com/nbirillo/coding-assistant-server/blob/master/consts/consts.js).
+2. Add a new language to the Gender model from the [gender model file](https://github.com/nbirillo/coding-assistant-server/blob/master/models/consts-lists/gender.js). For example:
+ ```
+ de: {type: String},
+ ``` 
 
 ## Country
 
-**Todo**
+1. Add a new language to the `LANGUAGES` variable from the [const file](https://github.com/nbirillo/coding-assistant-server/blob/master/consts/consts.js).
+2. Add a new language to the Country model from the [country model file](https://github.com/nbirillo/coding-assistant-server/blob/master/models/consts-lists/country.js). For example:
+ ```
+ de: {type: String},
+ ``` 
 
 ## Experience
 
-**Todo**
+1. Add a new language to the `LANGUAGES` variable from the [const file](https://github.com/nbirillo/coding-assistant-server/blob/master/consts/consts.js).
+2. Add a new language to the Experience model from the [experience model file](https://github.com/nbirillo/coding-assistant-server/blob/master/models/consts-lists/experience.js). For example:
+ ```
+ de: {type: String},
+ ``` 
