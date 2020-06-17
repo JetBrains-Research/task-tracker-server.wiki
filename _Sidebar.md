@@ -3,3 +3,4 @@
   - [Task](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Task)
   - [Data-item](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Data-item)
   - [Activity-tracker-item](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Activity-tracker-item)
+  - [Settings](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Settings)

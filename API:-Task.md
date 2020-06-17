@@ -47,9 +47,7 @@ To add _a new language_ to do the following steps:
  de: { type: Schema.ObjectId, ref: 'TaskDescription' }
  ``` 
 
-**Note**: you also should to add the new language to the general settings model.
-
-**TODO: add link to the general settings model**
+**Note**: you also should to add the new language to the [settings model](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Settings#add-new-language).
 
 ## Routes
 
@@ -115,7 +113,7 @@ Parameter | Type | Description
 
 The public fields of the task.
 
-An example of the response:
+#### An example of the response
 
 ```
 {
