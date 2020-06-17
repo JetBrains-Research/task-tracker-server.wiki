@@ -41,33 +41,34 @@ Available languages:
 
 ```
 {
-    "key": "Max digit",
-    "examples": [
-        {
-            "input": "11111111",
-            "output": "1"
-        },
-        {
-            "input": "123034655943",
-            "output": "9"
-        },
-        {
-            "input": "4",
-            "output": "4"
-        }
-    ],
-    "en": {
-        "name": "Наибольшая цифра",
-        "description": "Find the largest digit in a string of digits.",
-        "input": "The program receives a string of nonzero length containing only digits.",
-        "output": "Выведите максимальную цифру, которая встречается во введенной строке."
+  "key": "Max digit",
+  "examples": 
+  [
+    {
+      "input": "11111111",
+      "output": "1"
     },
-    "ru": {
-        "name": "Наибольшая цифра",
-        "description": "Найти наибольшую цифру в строке, состоящей из цифр.",
-        "input": "Программа получает на вход строку ненулевой длины, содержащую только десятичные цифры.",
-        "output": "Выведите максимальную цифру, которая встречается во введенной строке."
+    {
+      "input": "123034655943",
+      "output": "9"
+    },
+    {
+      "input": "4",
+      "output": "4"
     }
+  ],
+  "en": {
+    "name": "Наибольшая цифра",
+    "description": "Find the largest digit in a string of digits.",
+    "input": "The program receives a string of nonzero length containing only digits.",
+    "output": "Выведите максимальную цифру, которая встречается во введенной строке."
+  },
+  "ru": {
+    "name": "Наибольшая цифра",
+    "description": "Найти наибольшую цифру в строке, состоящей из цифр.",
+    "input": "Программа получает на вход строку ненулевой длины, содержащую только десятичные цифры.",
+    "output": "Выведите максимальную цифру, которая встречается во введенной строке."
+  }
 }
 ```
 
@@ -93,41 +94,43 @@ Parameter | Type | Description
 
 ```
 {
-	"key": "max_digit",
-	"descriptions": [
-		{
-			"language": "en",
-			"info": {
-				"name": "Max digit",
-				"description": "Find the largest digit in a string of digits.",
-				"input": "The program receives a string of nonzero length containing only digits.",
-				"output": "Print the maximum digit that appears in the input string."
-			}
-		},
-		{
-			"language": "ru",
-			"info": {
-				"name": "Наибольшая цифра",
-				"description": "Найти наибольшую цифру в строке, состоящей из цифр.",
-				"input": "Программа получает на вход строку ненулевой длины, содержащую только десятичные цифры.",
-				"output": "Выведите максимальную цифру, которая встречается во введенной строке."
-			}
-		}
-	],
-	"examples": [
-		{
-			"input": "11111111",
-			"output": "1"
-		},
-		{
-			"input": "123034655943",
-			"output": "9"
-		},
-		{
-			"input": "4",
-			"output": "4"
-		}
-	] 
+  "key": "max_digit",
+  "descriptions": 
+  [
+    {
+      "language": "en",
+      "info": {
+        "name": "Max digit",
+        "description": "Find the largest digit in a string of digits.",
+        "input": "The program receives a string of nonzero length containing only digits.",
+        "output": "Print the maximum digit that appears in the input string."
+      }
+    },
+    {
+      "language": "ru",
+      "info": {
+        "name": "Наибольшая цифра",
+        "description": "Найти наибольшую цифру в строке, состоящей из цифр.",
+        "input": "Программа получает на вход строку ненулевой длины, содержащую только десятичные цифры.",
+        "output": "Выведите максимальную цифру, которая встречается во введенной строке."
+      }
+    }
+  ],
+  "examples": 
+  [
+    {
+      "input": "11111111",
+      "output": "1"
+    },
+    {
+      "input": "123034655943",
+      "output": "9"
+    },
+    {
+      "input": "4",
+      "output": "4"
+    }
+  ] 
 }
 ```
 
