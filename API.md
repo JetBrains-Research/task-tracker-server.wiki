@@ -11,3 +11,4 @@ Available models:
 - **Settings**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Settings).
 - **Gender**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Gender).
 - **Country**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Country).
+- **Experience**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Experience).
