@@ -44,17 +44,14 @@ Available languages:
     "key": "Max digit",
     "examples": [
         {
-            "_id": "5ee903a6b0a60a2487627de8",
             "input": "11111111",
             "output": "1"
         },
         {
-            "_id": "5ee903a6b0a60a2487627de9",
             "input": "123034655943",
             "output": "9"
         },
         {
-            "_id": "5ee903a6b0a60a2487627dea",
             "input": "4",
             "output": "4"
         }
