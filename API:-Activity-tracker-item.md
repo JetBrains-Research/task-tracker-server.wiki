@@ -24,7 +24,7 @@ The public fields of the activity-tracker-item:
 
 Field | Type | Description
 ---   | --- | ---
-**externalAtiId** |  Integer | external id
+**id** |  Integer | external id
 **codePath** |  String | path for the _activity tracker file_. It can be `null`
 
 
