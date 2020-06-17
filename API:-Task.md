@@ -37,6 +37,43 @@ Available languages:
 - **en** - English
 - **ru** - Russian
 
+#### An example of the response
+
+```
+{
+    "key": "Max digit",
+    "examples": [
+        {
+            "_id": "5ee903a6b0a60a2487627de8",
+            "input": "11111111",
+            "output": "1"
+        },
+        {
+            "_id": "5ee903a6b0a60a2487627de9",
+            "input": "123034655943",
+            "output": "9"
+        },
+        {
+            "_id": "5ee903a6b0a60a2487627dea",
+            "input": "4",
+            "output": "4"
+        }
+    ],
+    "en": {
+        "name": "Наибольшая цифра",
+        "description": "Find the largest digit in a string of digits.",
+        "input": "The program receives a string of nonzero length containing only digits.",
+        "output": "Выведите максимальную цифру, которая встречается во введенной строке."
+    },
+    "ru": {
+        "name": "Наибольшая цифра",
+        "description": "Найти наибольшую цифру в строке, состоящей из цифр.",
+        "input": "Программа получает на вход строку ненулевой длины, содержащую только десятичные цифры.",
+        "output": "Выведите максимальную цифру, которая встречается во введенной строке."
+    }
+}
+```
+
 ### Add new language
 
 To add _a new language_ to do the following steps:
@@ -112,43 +149,6 @@ Parameter | Type | Description
 #### Response
 
 The public fields of the task.
-
-#### An example of the response
-
-```
-{
-    "key": "Max digit",
-    "examples": [
-        {
-            "_id": "5ee903a6b0a60a2487627de8",
-            "input": "11111111",
-            "output": "1"
-        },
-        {
-            "_id": "5ee903a6b0a60a2487627de9",
-            "input": "123034655943",
-            "output": "9"
-        },
-        {
-            "_id": "5ee903a6b0a60a2487627dea",
-            "input": "4",
-            "output": "4"
-        }
-    ],
-    "en": {
-        "name": "Наибольшая цифра",
-        "description": "Find the largest digit in a string of digits.",
-        "input": "The program receives a string of nonzero length containing only digits.",
-        "output": "Выведите максимальную цифру, которая встречается во введенной строке."
-    },
-    "ru": {
-        "name": "Наибольшая цифра",
-        "description": "Найти наибольшую цифру в строке, состоящей из цифр.",
-        "input": "Программа получает на вход строку ненулевой длины, содержащую только десятичные цифры.",
-        "output": "Выведите максимальную цифру, которая встречается во введенной строке."
-    }
-}
-```
 
 ---
 
