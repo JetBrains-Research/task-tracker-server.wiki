@@ -10,3 +10,4 @@ Available models:
 - **Activity tracker item**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Activity-tracker-item).
 - **Settings**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Settings).
 - **Gender**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Gender).
+- **Country**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Country).
