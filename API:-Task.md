@@ -23,6 +23,14 @@ Field | Type | Description
 **en**       |  Object          | detail description for the task in English
 **...**      |  Object          | detail description for the task in the _different_ languages
 
+The public fields of the task:
+
+Field | Type | Description
+---   | --- | --- 
+**key**     | String    | key of the task
+**descriptions**     | List of objects    | description of the task in the different languages
+**examples**     | List of objects    | list of the examples of code
+
 Available languages:
 
 - **en** - English
@@ -104,13 +112,7 @@ Parameter | Type | Description
 
 #### Response
 
-The public fields of the task:
-
-Field | Type | Description
----   | --- | --- 
-**key**     | String    | key of the task
-**descriptions**     | List of objects    | description of the task in the different languages
-**examples**     | List of objects    | list of the examples of code
+The public fields of the task.
 
 An example of the response:
 
