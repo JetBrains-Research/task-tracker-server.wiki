@@ -5,7 +5,7 @@
 - [Routes](#routes)
   - [Create a gender](#create-a-gender)
   - [Get all genders](#get-all-genders)
-  - [Delete the genders](#delete-the-gender)
+  - [Delete the gender](#delete-the-gender)
   
  
 ## Description
