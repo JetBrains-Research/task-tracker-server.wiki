@@ -14,6 +14,8 @@ The model stores _tasks_ from the [codetracker](https://github.com/JetBrains-Res
 
 ## Model
 
+### Model description
+
 Field | Type | Description
 ---   | --- | ---
 **key**      |  String          | the task key. It must be unique
@@ -26,7 +28,19 @@ Available languages:
 - **en** - English
 - **ru** - Russian
 
-**TODO: add language**
+### Add new language
+
+To add _a new language_ to do the following steps:
+
+1. Add a new language to the `LANGUAGES` variable from the [const file](https://github.com/nbirillo/coding-assistant-server/blob/master/consts/consts.js).
+2. Add a new language to the Task model from the [task model file](https://github.com/nbirillo/coding-assistant-server/blob/master/models/task.js). For example:
+ ```
+ de: { type: Schema.ObjectId, ref: 'TaskDescription' }
+ ``` 
+
+**Note**: you also should to add the new language to the general settings model.
+
+**TODO: add link to the general settings model**
 
 ## Routes
 
