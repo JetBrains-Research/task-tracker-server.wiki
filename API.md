@@ -9,4 +9,4 @@ Available models:
 - **Data item**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Data-item).
 - **Activity tracker item**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Activity-tracker-item).
 - **Settings**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Settings).
-
+- **Gender**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Gender).
