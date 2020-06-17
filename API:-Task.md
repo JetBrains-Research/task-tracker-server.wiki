@@ -26,9 +26,16 @@ Available languages:
 - **en** - English
 - **ru** - Russian
 
+**TODO: add language**
+
 ## Routes
 
 ### Create a task
+
+URL | Type | Description
+---   | --- | --- 
+`/api/task`     | `POST`    | create a new task in the database
+
 
 ### Get all tasks
 
