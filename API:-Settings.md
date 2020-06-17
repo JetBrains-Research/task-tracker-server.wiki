@@ -89,18 +89,6 @@ Available languages:
 }
 ```
 
-### Add new language
-
-To add _a new language_ to do the following steps:
-
-1. Add a new language to the `LANGUAGES` variable from the [const file](https://github.com/nbirillo/coding-assistant-server/blob/master/consts/consts.js).
-2. Add a new language to the Settings model from the [settings model file](https://github.com/nbirillo/coding-assistant-server/blob/master/models/settings/settings.js). For example:
- ```
- de: { type: Schema.ObjectId, ref: 'SettingsDescription' }
- ``` 
-
-**Note**: you also should to add the new language to the [task model](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Task#add-new-language).
-
 ## Routes
 
 ### Create settings
