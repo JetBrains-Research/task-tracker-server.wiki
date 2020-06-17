@@ -1,5 +1,6 @@
 - [Home](https://github.com/nbirillo/coding-assistant-server/wiki)
 - [Documentation](https://github.com/nbirillo/coding-assistant-server/wiki/Documentation)
+  - [Get languages](https://github.com/nbirillo/coding-assistant-server/wiki/Documentation:-get-languages)
   - [Add a new language](https://github.com/nbirillo/coding-assistant-server/wiki/Documentation:-Add-a-new-language)
 - [API](https://github.com/nbirillo/coding-assistant-server/wiki/API)
   - [Task](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Task)
@@ -9,4 +10,3 @@
   - [Gender](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Gender)
   - [Country](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Country)
   - [Experience](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Experience)
-
