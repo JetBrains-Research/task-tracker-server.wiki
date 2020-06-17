@@ -1,5 +1,5 @@
 - [Home](https://github.com/nbirillo/coding-assistant-server/wiki)
-- [Documentation]
+- [Documentation](https://github.com/nbirillo/coding-assistant-server/wiki/Documentation)
   - [Add-a-new-language](https://github.com/nbirillo/coding-assistant-server/wiki/Documentation:-Add-a-new-language)
 - [API](https://github.com/nbirillo/coding-assistant-server/wiki/API)
   - [Task](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Task)
