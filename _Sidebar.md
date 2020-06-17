@@ -7,3 +7,4 @@
   - [Activity-tracker-item](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Activity-tracker-item)
   - [Settings](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Settings)
   - [Gender](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Gender)
+  - [Country](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Country)
