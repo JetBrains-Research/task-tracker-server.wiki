@@ -7,3 +7,4 @@ A server for the [Coding Assistant](https://github.com/JetBrains-Research/codetr
 ## Documentation
 
 - [API](https://github.com/nbirillo/coding-assistant-server/wiki/API)
+- [Add a new language]()
