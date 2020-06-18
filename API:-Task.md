@@ -41,7 +41,7 @@ Available languages:
 
 ```
 {
-  "key": "Max digit",
+  "key": "max_digit",
   "examples": 
   [
     {
