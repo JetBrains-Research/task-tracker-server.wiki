@@ -29,8 +29,7 @@ Field | Type | Description
 ---   | --- | --- 
 **key**     | String    | key of the task
 **examples**     | List of objects    | list of the examples of code
-**en**       |  Object          | detail description for the task in English
-**...**      |  Object          | detail description for the task in the _different_ languages
+**infoTranslation**|  List of objects  | detail description for the task in the different languages. Seen an example of the response bellow
 
 Available languages:
 
