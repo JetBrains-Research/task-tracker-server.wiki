@@ -20,7 +20,7 @@ List of the languages.
 
 ```
 [
-    "en",
-    "ru"
+  { "key":"en" },
+  { "key":"ru" },
 ]
 ```
