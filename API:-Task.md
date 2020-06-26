@@ -57,20 +57,23 @@ Available languages:
       "output": "4"
     }
   ],
-  "info": {
-    "en": {
+  "infoTranslation": 
+  [
+    {"key":"en"},
+    {
       "name": "Max digit",
       "description": "Find the largest digit in a string of digits.",
       "input": "The program receives a string of nonzero length containing only digits.",
       "output": "Print the maximum digit that appears in the input string."
     },
-    "ru": {
+    {"key":"ru"},
+    {
       "name": "Наибольшая цифра",
       "description": "Найти наибольшую цифру в строке, состоящей из цифр.",
       "input": "Программа получает на вход строку ненулевой длины, содержащую только десятичные цифры.",
       "output": "Выведите максимальную цифру, которая встречается во введенной строке."
     }
-  }
+  ]
 }
 ```
 
