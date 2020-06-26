@@ -29,7 +29,7 @@ The public fields of settings:
 Field | Type | Description
 ---   | --- | --- 
 **key**      |  String         | the gender key. It must be unique
-**translation**|  List of objects  | gender in the different languages. Seen an example of the response bellow
+**translation**|  List of objects  | gender in different languages. Seen an example of the response bellow
 
 Available languages:
 
