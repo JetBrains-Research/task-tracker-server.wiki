@@ -29,8 +29,7 @@ The public fields of settings:
 Field | Type | Description
 ---   | --- | --- 
 **key**      |  String         | the gender key. It must be unique
-**en**       |  String          | gender in English
-**...**      |  String          | gender in the _different_ languages
+**translation**|  List of objects  | gender in the different languages. Seen an example of the response bellow
 
 Available languages:
 
@@ -42,8 +41,13 @@ Available languages:
 ```
 {
     "key": "male",
-    "ru": "Мужской",
-    "en": "Male"
+    "translation": 
+    [
+      { "key":"en" },
+      "Male",
+      { "key":"ru" },
+      "Мужской"
+    ]
 }
 ```
 
