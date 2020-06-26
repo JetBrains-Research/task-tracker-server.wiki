@@ -9,4 +9,3 @@
   - [Settings](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Settings)
   - [Gender](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Gender)
   - [Country](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Country)
-  - [Experience](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Experience)
