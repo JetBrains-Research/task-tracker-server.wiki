@@ -29,8 +29,7 @@ The public fields of settings:
 Field | Type | Description
 ---   | --- | --- 
 **key**      |  String         | the country key. It must be unique
-**en**       |  String          | country in English
-**...**      |  String          | country in the _different_ languages
+**translation**|  List of objects  | country in different languages. Seen an example of the response bellow
 
 Available languages:
 
@@ -42,8 +41,13 @@ Available languages:
 ```
 {
     "key": "russia",
-    "ru": "Россия",
-    "en": "Russia"
+    "translation": 
+    [
+      { "key":"en" },
+      "Russia",
+      { "key":"ru" },
+      "Россия"
+    ]
 }
 ```
 
