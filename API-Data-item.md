@@ -43,7 +43,7 @@ URL | Type | Description
 
 Parameter | Type | Description
 ---   | --- | --- 
-**codetracker**     | File    | codetracker file
+**PLUGIN_NAME**     | File    | PLUGIN_NAME file
 **activityTrackerKey**     | Number    | activity-tracker-item external id. It is an optional parameter
 
 #### Response
