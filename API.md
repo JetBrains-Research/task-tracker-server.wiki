@@ -5,9 +5,9 @@ The default local base url is `localhost:3000` for the server and `localhost:270
 ## API
 
 Available models:
-- **Task**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Task).
-- **Data item**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Data-item).
-- **Activity tracker item**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Activity-tracker-item).
-- **Settings**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Settings).
-- **Gender**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Gender).
-- **Country**. See [API documentation](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Country).
+- **Task**. See [[API documentation|API-Task]].
+- **Data item**. See [[API documentation|API-Data-item]].
+- **Activity tracker item**. See [[API documentation|API-Activity-tracker-item]].
+- **Settings**. See [[API documentation|API-Settings]].
+- **Gender**. See [[API documentation|API-Gender]].
+- **Country**. See [[API documentation|API-Country]].

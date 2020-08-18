@@ -6,5 +6,5 @@ A server for the [Coding Assistant](https://github.com/JetBrains-Research/codetr
 
 ## Sections
 
-- [Documentation](https://github.com/nbirillo/coding-assistant-server/wiki/Documentation)
-- [API](https://github.com/nbirillo/coding-assistant-server/wiki/API)
+- [[Documentation|Documentation]]
+- [[API|API]]

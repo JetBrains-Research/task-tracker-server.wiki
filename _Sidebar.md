@@ -1,11 +1,11 @@
-- [Home](https://github.com/nbirillo/coding-assistant-server/wiki)
-- [Documentation](https://github.com/nbirillo/coding-assistant-server/wiki/Documentation)
-  - [Get languages](https://github.com/nbirillo/coding-assistant-server/wiki/Documentation:-Get-languages)
-  - [Add a new language](https://github.com/nbirillo/coding-assistant-server/wiki/Documentation:-Add-a-new-language)
-- [API](https://github.com/nbirillo/coding-assistant-server/wiki/API)
-  - [Task](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Task)
-  - [Data-item](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Data-item)
-  - [Activity-tracker-item](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Activity-tracker-item)
-  - [Settings](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Settings)
-  - [Gender](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Gender)
-  - [Country](https://github.com/nbirillo/coding-assistant-server/wiki/API:-Country)
+- [[Home|Home]]
+- [[Documentation|Documentation]]
+  - [[Get languages|Documentation-Get-languages]]
+  - [[Add a new language|Documentation-Add-a-new-language]]
+- [[API\API]]
+  - [[Task|API-Task]]
+  - [[Data-item|API-Data-item]]
+  - [[Activity-tracker-item|API-Activity-tracker-item]]
+  - [[Settings|API-Settings]]
+  - [[Gender|API-Gender]]
+  - [[Country|API-Country]]
