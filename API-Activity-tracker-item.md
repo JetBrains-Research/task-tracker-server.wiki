@@ -6,8 +6,7 @@
   - [Create an activity-tracker-item](#create-an-activity-tracker-item)
   - [Get all activity-tracker-items](#get-all-activity-tracker-items)
   - [Get the activity-tracker-item](#get-the-activity-tracker-item)
-  - [Change the activity-tracker-item](#change-the-activity-tracker-item)
-
+  
 ## Description
 
 The model stores _activity-tracker files_ from the PLUGIN_NAME plugin.
@@ -19,6 +18,7 @@ Field | Type | Description
 **id** |  ObjectId  |  internal [MongoDB id](https://docs.mongodb.com/manual/reference/method/ObjectId/)
 **externalAtiId** |  Integer | external id
 **codePath** |  String | path for the _activity tracker file_
+**createdAt** |  Date | created date
 
 The public fields of the activity-tracker-item:
 
@@ -26,7 +26,7 @@ Field | Type | Description
 ---   | --- | ---
 **id** |  Integer | external id
 **codePath** |  String | path for the _activity tracker file_. It can be `null`
-
+**createdAt** |  Date | created date
 
 ## Routes
 
@@ -88,25 +88,4 @@ The public fields of the activity-tracker-item.
 
 ---
 
-
-
-### Change the activity-tracker-item
-
-#### Route
-
-URL | Type | Description
----   | --- | --- 
-`/api/activity-tracker-item/:id`| `PUT`  | replace activity-tracker `codePath`
-
-
-#### The query body
-
-Parameter | Type | Description
----   | --- | --- 
-**activitytracker**     | File    | activity-tracker file
-
-
-#### Response
-
-The public fields of the activity-tracker-item.
 
