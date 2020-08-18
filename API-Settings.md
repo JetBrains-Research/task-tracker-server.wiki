@@ -10,7 +10,7 @@
   
 ## Description
 
-Content for UI panels in different languages for the [codetracker](https://github.com/JetBrains-Research/codetracker) plugin.
+Content for UI panels in different languages for the PLUGIN_NAME plugin.
 
 ## Model
 

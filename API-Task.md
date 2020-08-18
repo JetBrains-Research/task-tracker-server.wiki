@@ -10,7 +10,7 @@
 
 ## Description
 
-The model stores _tasks_ from the [codetracker](https://github.com/JetBrains-Research/codetracker) plugin.
+The model stores _tasks_ from the PLUGIN_NAME plugin.
 
 ## Model
 

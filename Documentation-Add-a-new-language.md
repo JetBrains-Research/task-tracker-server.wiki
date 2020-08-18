@@ -16,8 +16,8 @@ To add a new language to do it for the following models:
 
 To add _a new language_ to do the following steps:
 
-1. Add a new language to the `LANGUAGES` variable from the [const file](https://github.com/nbirillo/coding-assistant-server/blob/master/consts/consts.js).
-2. Add a new language to the Task model from the [task model file](https://github.com/nbirillo/coding-assistant-server/blob/master/models/task/task.js). For example:
+1. Add a new language to the `LANGUAGES` variable from the const file.
+2. Add a new language to the Task model from the task model file. For example:
  ```
  de: { type: Schema.ObjectId, ref: 'TaskDescription' }
  ``` 
@@ -26,8 +26,8 @@ To add _a new language_ to do the following steps:
 
 To add _a new language_ to do the following steps:
 
-1. Add a new language to the `LANGUAGES` variable from the [const file](https://github.com/nbirillo/coding-assistant-server/blob/master/consts/consts.js).
-2. Add a new language to the Settings model from the [settings model file](https://github.com/nbirillo/coding-assistant-server/blob/master/models/settings/settings.js). For example:
+1. Add a new language to the `LANGUAGES` variable from the const file.
+2. Add a new language to the Settings model from the settings model file. For example:
  ```
  de: { type: Schema.ObjectId, ref: 'SettingsDescription' }
  ``` 
@@ -36,24 +36,24 @@ To add _a new language_ to do the following steps:
 
 To add _a new language_ to do the following steps:
 
-1. Add a new language to the `LANGUAGES` variable from the [const file](https://github.com/nbirillo/coding-assistant-server/blob/master/consts/consts.js).
-2. Add a new language to the Gender model from the [gender model file](https://github.com/nbirillo/coding-assistant-server/blob/master/models/consts-lists/gender.js). For example:
+1. Add a new language to the `LANGUAGES` variable from the const file.
+2. Add a new language to the Gender model from the gender model file. For example:
  ```
  de: {type: String},
  ``` 
 
 ## Country
 
-1. Add a new language to the `LANGUAGES` variable from the [const file](https://github.com/nbirillo/coding-assistant-server/blob/master/consts/consts.js).
-2. Add a new language to the Country model from the [country model file](https://github.com/nbirillo/coding-assistant-server/blob/master/models/consts-lists/country.js). For example:
+1. Add a new language to the `LANGUAGES` variable from the const file.
+2. Add a new language to the Country model from the country model file. For example:
  ```
  de: {type: String},
  ``` 
 
 ## Experience
 
-1. Add a new language to the `LANGUAGES` variable from the [const file](https://github.com/nbirillo/coding-assistant-server/blob/master/consts/consts.js).
-2. Add a new language to the Experience model from the [experience model file](https://github.com/nbirillo/coding-assistant-server/blob/master/models/consts-lists/experience.js). For example:
+1. Add a new language to the `LANGUAGES` variable from the const file.
+2. Add a new language to the Experience model from the experience model file. For example:
  ```
  de: {type: String},
  ``` 
