@@ -2,7 +2,7 @@
 - [[Documentation|Documentation]]
   - [[Get languages|Documentation-Get-languages]]
   - [[Add a new language|Documentation-Add-a-new-language]]
-- [[API\API]]
+- [[API|API]]
   - [[Task|API-Task]]
   - [[Data-item|API-Data-item]]
   - [[Activity-tracker-item|API-Activity-tracker-item]]
