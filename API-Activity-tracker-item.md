@@ -9,7 +9,7 @@
   
 ## Description
 
-The model stores _activity-tracker files_ from the PLUGIN_NAME plugin.
+The model stores _activity-tracker files_ from the TaskTracker plugin.
 
 ## Model
 

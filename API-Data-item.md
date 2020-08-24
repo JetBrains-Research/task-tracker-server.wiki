@@ -9,7 +9,7 @@
 
 ## Description
 
-The model stores _user files_ from the PLUGIN_NAME plugin.
+The model stores _user files_ from the TaskTracker plugin.
 
 ## Model
 
@@ -43,7 +43,7 @@ URL | Type | Description
 
 Parameter | Type | Description
 ---   | --- | --- 
-**PLUGIN_NAME**     | File    | PLUGIN_NAME file
+**TaskTracker**     | File    | TaskTracker file
 **activityTrackerKey**     | Number    | activity-tracker-item external id. It is an optional parameter
 
 #### Response

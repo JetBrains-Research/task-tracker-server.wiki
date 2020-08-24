@@ -2,7 +2,7 @@
 
 ## Short description
 
-A server for the PLUGIN_NAME plugin.
+A server for the TaskTracker plugin.
 
 ## Sections
 

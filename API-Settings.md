@@ -10,7 +10,7 @@
   
 ## Description
 
-Content for UI panels in different languages for the PLUGIN_NAME plugin.
+Content for UI panels in different languages for the TaskTracker plugin.
 
 ## Model
 

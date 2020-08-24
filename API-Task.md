@@ -10,7 +10,7 @@
 
 ## Description
 
-The model stores _tasks_ from the PLUGIN_NAME plugin.
+The model stores _tasks_ from the TaskTracker plugin.
 
 ## Model
 
