@@ -9,7 +9,7 @@
 
 ## Description
 
-The model stores _activity-tracker files_ from the [codetracker](https://github.com/JetBrains-Research/codetracker) plugin.
+The model stores _activity-tracker files_ from the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin.
 
 ## Model
 
