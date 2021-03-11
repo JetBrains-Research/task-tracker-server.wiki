@@ -2,7 +2,7 @@
 
 ## Short description
 
-A server for the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin.
+A server for interaction with the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin.
 
 ## Sections
 

@@ -9,7 +9,7 @@
 
 ## Description
 
-The model stores _user files_ from the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin.
+The model stores _user files_ in the server from the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin.
 
 ## Model
 
@@ -43,12 +43,16 @@ URL | Type | Description
 
 Parameter | Type | Description
 ---   | --- | --- 
-**codetracker**     | File    | codetracker file
+**tasktracker**     | File    | tasktracker file (in `csv` format)
 **activityTrackerKey**     | Number    | activity-tracker-item external id. It is an optional parameter
 
 #### Response
 
-The public fields of the data-item.
+The external id of the data-item.
+
+## A query example using the Postman tool
+
+<img src="./images/api_data_item_post.png">
 
 ---
 

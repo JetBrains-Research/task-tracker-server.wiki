@@ -19,7 +19,7 @@ The model stores _tasks_ from the [TaskTracker](https://github.com/JetBrains-Res
 Field | Type | Description
 ---   | --- | ---
 **key**      |  String          | the task key. It must be unique
-**examples** |  List of objects | list of the examples of code. Each item has two fields: **input** (type - `String`) and input (**output** - `String`) 
+**examples** |  List of objects | list of the examples of code. Each item has two fields: **input** (type - `String`) and **output** (type - `String`) 
 **en**       |  Object          | detail description for the task in English
 **...**      |  Object          | detail description for the task in the _different_ languages
 
@@ -31,7 +31,7 @@ Field | Type | Description
 **examples**     | List of objects    | list of the examples of code
 **infoTranslation**|  List of objects  | detail description for the task in the different languages. Seen an example of the response bellow
 
-Available languages:
+Available languages in the default configuration:
 
 - **en** - English
 - **ru** - Russian
@@ -58,14 +58,14 @@ Available languages:
   ],
   "infoTranslation": 
   [
-    {"key":"en"},
+    { "key":"en" },
     {
       "name": "Max digit",
       "description": "Find the largest digit in a string of digits.",
       "input": "The program receives a string of nonzero length containing only digits.",
       "output": "Print the maximum digit that appears in the input string."
     },
-    {"key":"ru"},
+    { "key":"ru" },
     {
       "name": "Наибольшая цифра",
       "description": "Найти наибольшую цифру в строке, состоящей из цифр.",
@@ -141,6 +141,10 @@ Parameter | Type | Description
 #### Response
 
 The public fields of the task.
+
+## A query example using the Postman tool
+
+<img src="./images/api_task_post.png">
 
 ---
 

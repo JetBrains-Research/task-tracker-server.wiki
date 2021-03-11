@@ -24,3 +24,7 @@ List of the languages.
   { "key":"ru" },
 ]
 ```
+
+## A query example using the Postman tool
+
+<img src="./images/all_language_get.png">
