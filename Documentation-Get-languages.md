@@ -1,22 +1,26 @@
 ## Description
 
-Use this page to get the available languages.
+Use this operation to view the interface languages in which the UI panels and tasks can be written.
 
-## Route
+## Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/language/all`     | `GET`    | get the available languages
+`/api/language/all`     | `GET`    | Get all available interface languages.
 
-## The query body
+## Request parameters
 
 Empty body.
 
+### Request example in Postman
+
+<img src="./images/all_language_get.png">
+
 ## Response
 
-List of the languages.
+Array of language keys.
 
-## An example of the response
+### Response example
 
 ```
 [
@@ -24,7 +28,3 @@ List of the languages.
   { "key":"ru" },
 ]
 ```
-
-## A query example using the Postman tool
-
-<img src="./images/all_language_get.png">

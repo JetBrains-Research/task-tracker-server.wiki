@@ -1,8 +1,10 @@
 ## Table of Contents
 
 - [Description](#description)
-- [Model](#model)
-- [Routes](#routes)
+  - [Model](#model)
+  - [Public fields](#public-fields)
+  - [Response example](#response-example)
+- [Operations](#operations)
   - [Create a country](#create-a-country)
   - [Get all countries](#get-all-countries)
   - [Get the country](#get-the-country)
@@ -14,29 +16,26 @@
 Countries for UI panels in different languages for the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin.
 
 
-## Model
-
-### Model description
+### Model
 
 Field | Type | Description
 ---   | --- | ---
-**key**      |  String         | the country key. It must be unique
-**en**       |  String          | country in English
-**...**      |  String          | country in the _different_ languages
+`key`      |  String         | Country key. Must be unique.
+`{lng_key}`   |  String       | Country name in the language specified by the interface language key (`en`, `ru`, `de`, and others). For example, `en` stands for a country name in English.
 
-The public fields of settings:
+### Public fields
 
 Field | Type | Description
 ---   | --- | --- 
-**key**      |  String         | the country key. It must be unique
-**translation**|  List of objects  | country in different languages. Seen an example of the response bellow
+`key`      |  String         | Country key. Must be unique.
+`translation`|  Array  | Country names in different languages. See a response example below.
 
 Available languages:
 
 - **en** - English
 - **ru** - Russian
 
-#### An example of the response
+### Response example
 
 ```
 {
@@ -51,27 +50,26 @@ Available languages:
 }
 ```
 
-## Routes
+## Operations
 
 ### Create a country
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/country`     | `POST`    | create a new country in the database
+`/api/country`     | `POST`    | Create a new country in the database.
 
 
-#### The query body
-
+#### Request parameters
 
 Parameter | Type | Description
 ---   | --- | --- 
-**key**     | String    | key of the country. It must be unique in the database
-**descriptions**     | List of objects    | description of the country in the different languages
+`key`     | String    | Key of the country. Must be unique in the database.
+`descriptions`     | Array    | Names of the country in different languages.
 
 
-#### An example of the query body
+#### Request example
 
 ```
 {
@@ -92,20 +90,20 @@ Parameter | Type | Description
 
 #### Response
 
-The public fields of the country.
+Public fields of the country.
 
 ---
 
 
 ### Get all countries
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/country/all`     | `GET`    | get all countries
+`/api/country/all`     | `GET`    | Get all countries.
 
-#### The query body
+#### Request parameters
 
 Empty body.
 
@@ -117,38 +115,38 @@ List of the countries. Each country has the public fields of the country model.
 
 ### Get the country
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/country/:key`     | `GET`    | get country by key
+`/api/country/:key`     | `GET`    | Get a country by its key.
 
 
-#### The query body
+#### Request parameters
 
 Empty body.
 
 #### Response
 
-The public fields of the country.
+Public fields of the country.
 
 ---
 
 ### Delete the country
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/country/:key`     | `DELETE`    | delete country by key
+`/api/country/:key`     | `DELETE`    | Delete a country by its key.
 
 
-#### The query body
+#### Request parameters 
 
 Empty body.
 
 #### Response
 
-The public fields of the country.
+Public fields of the country.
 
 

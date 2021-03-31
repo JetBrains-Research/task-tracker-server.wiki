@@ -1,8 +1,10 @@
 ## Table of Contents
 
 - [Description](#description)
-- [Model](#model)
-- [Routes](#routes)
+  - [Model](#model)
+  - [Public fields](#public-fields)
+  - [Response example](#response-example)
+- [Operations](#operations)
   - [Create settings](#create-settings)
   - [Get settings](#get-settings)
   - [Delete settings](#delete-settings)
@@ -12,27 +14,24 @@
 
 Content for UI panels in different languages for the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin.
 
-## Model
-
-### Model description
+### Model
 
 Field | Type | Description
 ---   | --- | ---
-**en**       |  Object          | content in English
-**...**      |  Object          | content in the _different_ languages
+`{lng_key}`      |  Object          | Interface texts as shown to users in the language specified by the interface language key (`en`, `ru`, `de`, and others). For example, `en` stands for interface texts in English.
 
-The public fields of settings:
+### Public fields
 
 Field | Type | Description
 ---   | --- | --- 
-**...**       |  List of objects  | content in different languages. See an example of the response bellow
+---`...`       |  Array  | Interface texts in different languages. See a response example below.
 
 Available languages:
 
 - **en** - English
 - **ru** - Russian
 
-#### An example of the response
+### Response example
 
 ```
 [
@@ -113,25 +112,28 @@ Available languages:
 ]
 ```
 
-## Routes
-
+## Operations
+<!---clarify what this op allows to achieve in real life scenarios --->
 ### Create settings
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/settings`     | `POST`    | create settings in the database
+`/api/settings`     | `POST`    | Create --settings in the database.
 
-**Note**: you can create only _one_ exemplar of the settings in the database
+**Note**: you can create only _one_ instance of the settings in the database per request---.
+<!--what instance? a set of texts for a language? >> add this step to "add a new lng--->
 
-#### The query body
+#### Request parameters
 
 Parameter | Type | Description
 ---   | --- | --- 
-**descriptions**     | List of objects    | settings description in the different languages
+`descriptions`     | Array    | ---Updated interface texts in different languages.
 
-#### An example of the query body
+#### Request example
+
+<!---what exactly happens here? a new lng added or text in existing lngs updated??--->
 
 ```
 {
@@ -207,44 +209,41 @@ Parameter | Type | Description
 
 #### Response
 
-The public fields of settings.
+Public fields of the settings.
 
 ---
 
-
-
 ### Get settings
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/settings`     | `GET`    | get settings
+`/api/settings`     | `GET`    | Get all configured interface texts in different languages.
 
-#### The query body
+#### Request parameters
 
 Empty body.
 
 #### Response
 
-The public fields of settings.
+Public fields of the settings.
 
 ---
-
 
 
 ### Delete settings
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/settings`     | `DELETE`    | delete settings
+`/api/settings`     | `DELETE`    | Delete all interface texts in different languages----.
 
-#### The query body
+#### Request parameters 
 
 Empty body.
 
 #### Response
 
-The public fields of settings.
+Public fields of the settings.

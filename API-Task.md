@@ -1,8 +1,10 @@
 ## Table of Contents
 
 - [Description](#description)
-- [Model](#model)
-- [Routes](#routes)
+  - [Model](#model)
+  - [Public fields](#public-fields)
+  - [Response example](#response-example)
+- [Operations](#operations)
   - [Create a task](#create-a-task)
   - [Get all tasks](#get-all-tasks)
   - [Get the task](#get-the-task)
@@ -10,33 +12,30 @@
 
 ## Description
 
-The model stores _tasks_ from the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin.
+The `task` model is used to operate with programming tasks for [TaskTracker plugin](https://github.com/JetBrains-Research/task-tracker-plugin) users.
 
-## Model
-
-### Model description
+### Model
 
 Field | Type | Description
 ---   | --- | ---
-**key**      |  String          | the task key. It must be unique
-**examples** |  List of objects | list of the examples of code. Each item has two fields: **input** (type - `String`) and **output** (type - `String`) 
-**en**       |  Object          | detail description for the task in English
-**...**      |  Object          | detail description for the task in the _different_ languages
+`key`      |  String          | Unique user-defined identifier of the task.
+`examples` |  Array | Code examples. Each item has two fields: `input` (type: String) and `output` (type: String). 
+`{lng_key}`      |  Object          | Task text as shown to users in the language specified by the interface language key (`en`, `ru`, `de`, and others). For example, `en` stands for a task in English.
 
-The public fields of the task:
+### Public fields
 
 Field | Type | Description
 ---   | --- | --- 
-**key**     | String    | key of the task
-**examples**     | List of objects    | list of the examples of code
-**infoTranslation**|  List of objects  | detail description for the task in the different languages. Seen an example of the response bellow
+`key`     | String    | Unique user-defined identifier of the task.
+`examples`     | Array    | Code examples.
+`infoTranslation`|  Array  | Task texts in different languages. See a response example below.
 
 Available languages in the default configuration:
 
 - **en** - English
 - **ru** - Russian
 
-#### An example of the response
+### Response example
 
 ```
 {
@@ -76,25 +75,25 @@ Available languages in the default configuration:
 }
 ```
 
-## Routes
+## Operations
 
 ### Create a task
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/task`     | `POST`    | create a new task in the database
+`/api/task`     | `POST`    | Create a new task in the database.
 
-#### The query body
+#### Request parameters
 
 Parameter | Type | Description
 ---   | --- | --- 
-**key**     | String    | key of the task. It must be unique in the database
-**descriptions**     | List of objects    | description of the task in the different languages
-**examples**     | List of objects    | list of the examples of code
+`key`     | String    | Unique user-defined identifier of the task. Must be unique in the database,
+`descriptions`     | Array    | Task descriptions in different languages.
+`examples`     | Array    | Code examples.
 
-#### An example of the query body
+#### Request example
 
 ```
 {
@@ -137,33 +136,33 @@ Parameter | Type | Description
   ] 
 }
 ```
-
 #### Response
 
-The public fields of the task.
+Public fields of the task.
 
-## A query example using the Postman tool
+#### Request example in Postman
 
 <img src="./images/api_task_post.png">
+
 
 ---
 
 
 ### Get all tasks
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/task/all`     | `GET`    | get all tasks
+`/api/task/all`     | `GET`    | Get all tasks.
 
-#### The query body
+#### Request body
 
 Empty body.
 
 #### Response
 
-List of the tasks. Each task has the public fields of the task model.
+Array of tasks. Each task has the public fields of the task model.
 
 
 ---
@@ -171,19 +170,19 @@ List of the tasks. Each task has the public fields of the task model.
 
 ### Get the task
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/task/:key`     | `GET`    | get task by key
+`/api/task/:key`     | `GET`    | Get a task by the task key.
 
-#### The query body
+#### Request body
 
 Empty body.
 
 #### Response
 
-The public fields of the task.
+Public fields of the task.
 
 
 ---
@@ -191,17 +190,16 @@ The public fields of the task.
 
 ### Delete the task
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/task/:key`     | `DELETE`    | delete task by key
+`/api/task/:key`     | `DELETE`    | Delete a task by the task key.
 
-
-#### The query body
+#### Request body
 
 Empty body.
 
 #### Response
 
-The public fields of the task.
+Public fields of the task.

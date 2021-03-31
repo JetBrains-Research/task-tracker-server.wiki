@@ -1,8 +1,10 @@
 ## Table of Contents
 
 - [Description](#description)
-- [Model](#model)
-- [Routes](#routes)
+  - [Model](#model)
+  - [Public fields](#public-fields)
+  - [Response example](#response-example)
+- [Operations](#operations)
   - [Create a gender](#create-a-gender)
   - [Get all genders](#get-all-genders)
   - [Get the gender](#get-the-gender)
@@ -11,32 +13,28 @@
  
 ## Description
  
-Genders for UI panels in different languages for the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin.
+Genders for UI panels in different languages for the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin. `male` and `female` are already added, with labels (denotation) in English and Russian. 
 
-
-## Model
-
-### Model description
+### Model
 
 Field | Type | Description
 ---   | --- | ---
-**key**      |  String         | the gender key. It must be unique
-**en**       |  String          | gender in English
-**...**      |  String          | gender in the _different_ languages
+`key`      |  String         | Gender key. Must be unique.
+`{lng_key}`   |  String       | Gender label in the language specified by the interface language key (`en`, `ru`, `de`, and others). For example, `en` stands for a gender label in English.
 
-The public fields of settings:
+### Public fields
 
 Field | Type | Description
 ---   | --- | --- 
-**key**      |  String         | the gender key. It must be unique
-**translation**|  List of objects  | gender in different languages. Seen an example of the response bellow
+`key`      |  String         | Gender key. Must be unique.
+`translation`|  Array  | Gender labels in different languages. See a response example below.
 
 Available languages:
 
 - **en** - English
 - **ru** - Russian
 
-#### An example of the response
+### Response example
 
 ```
 {
@@ -51,27 +49,28 @@ Available languages:
 }
 ```
 
-## Routes
+## Operations
+
+<!---how do I add labels in new languages to existing gender keys? first delete gender then post it with new labels?--->
 
 ### Create a gender
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/gender`     | `POST`    | create a new gender in the database
+`/api/gender`     | `POST`    | Create a new gender for the user survey in the database.
 
 
-#### The query body
-
+#### Request parameters
 
 Parameter | Type | Description
 ---   | --- | --- 
-**key**     | String    | key of the gender. It must be unique in the database
-**descriptions**     | List of objects    | description of the gender in the different languages
+`key`     | String    | Key of the gender. Must be unique in the database.
+`descriptions`     | Array    | Denotation for the gender in different languages.
 
 
-#### An example of the query body
+#### Request example
 
 ```
 {
@@ -92,63 +91,63 @@ Parameter | Type | Description
 
 #### Response
 
-The public fields of the gender.
+Public fields of the gender.
 
 ---
 
 
 ### Get all genders
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/gender/all`     | `GET`    | get all genders
+`/api/gender/all`     | `GET`    | Get all genders.
 
-#### The query body
+#### Request parameters
 
 Empty body.
 
 #### Response
 
-List of the genders. Each gender has the public fields of the gender model.
+List of genders. Each gender has the public fields of the gender model.
 
 ---
 
 ### Get the gender
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/gender/:key`     | `GET`    | get gender by key
+`/api/gender/:key`     | `GET`    | Get gender denotations in different languages by the gender key.
 
 
-#### The query body
+#### Request parameters
 
 Empty body.
 
 #### Response
 
-The public fields of the gender.
+Public fields of the gender.
 
 ---
 
 ### Delete the gender
 
-#### Route
+#### Operation
 
-URL | Type | Description
+Endpoint | Method | Description
 ---   | --- | --- 
-`/api/gender/:key`     | `DELETE`    | delete gender by key
+`/api/gender/:key`     | `DELETE`    | Delete a gender by its key.
 
 
-#### The query body
+#### Request parameters
 
 Empty body.
 
 #### Response
 
-The public fields of the gender.
+Public fields of the gender.
 
 
