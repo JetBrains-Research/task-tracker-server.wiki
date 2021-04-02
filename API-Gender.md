@@ -8,9 +8,9 @@
   - [Response example](#response-example)
 - [Operations](#operations)
   - [Create a gender](#create-a-gender)
-  - [Get all genders](#get-all-genders)
-  - [Get the gender](#get-the-gender)
-  - [Delete the gender](#delete-the-gender)
+  - [Get genders](#get-genders)
+  - [Get a gender](#get-a-gender)
+  - [Delete a gender](#delete-a-gender)
   
  
 ## Description
@@ -100,7 +100,7 @@ Public fields of the gender.
 ---
 
 
-### Get all genders
+### Get genders
 
 #### Operation
 
@@ -118,7 +118,7 @@ List of genders. Each gender has the public fields of the gender model.
 
 ---
 
-### Get the gender
+### Get a gender
 
 #### Operation
 
@@ -137,7 +137,7 @@ Public fields of the gender.
 
 ---
 
-### Delete the gender
+### Delete a gender
 
 #### Operation
 
