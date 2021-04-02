@@ -1,3 +1,5 @@
+# Manage country denotations
+
 ## Table of Contents
 
 - [Description](#description)
@@ -6,14 +8,16 @@
   - [Response example](#response-example)
 - [Operations](#operations)
   - [Create a country](#create-a-country)
-  - [Get all countries](#get-all-countries)
-  - [Get the country](#get-the-country)
-  - [Delete the country](#delete-the-country)
+  - [Get countries](#get-countries)
+  - [Get a country](#get-a-country)
+  - [Delete a country](#delete-a-country)
   
  
 ## Description
  
-Countries for UI panels in different languages for the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin.
+Countries for UI panels in different languages for the [TaskTracker plugin](https://github.com/JetBrains-Research/task-tracker-plugin).
+
+You can manage the list of countries available in the user survey and their names in different languages via API. Alternatively, you can change the countries by editing your [countries config file](https://github.com/JetBrains-Research/task-tracker-server/blob/master/configs/task-tracker-sources/countries.js) directly and then regenerating the database.
 
 
 ### Model
@@ -95,7 +99,7 @@ Public fields of the country.
 ---
 
 
-### Get all countries
+### Get countries
 
 #### Operation
 
@@ -113,7 +117,7 @@ List of the countries. Each country has the public fields of the country model.
 
 ---
 
-### Get the country
+### Get a country
 
 #### Operation
 
@@ -132,7 +136,7 @@ Public fields of the country.
 
 ---
 
-### Delete the country
+### Delete a country
 
 #### Operation
 

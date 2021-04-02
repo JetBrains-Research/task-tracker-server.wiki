@@ -1,3 +1,5 @@
+# Store user solution snapshots
+
 ## Table of Contents
 
 - [Description](#description)

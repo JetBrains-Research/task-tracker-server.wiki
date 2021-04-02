@@ -1,3 +1,5 @@
+# Set up interface languages
+
 In the default configuration, the following languages are available:
 
 - **en** - English
@@ -10,8 +12,6 @@ In the default configuration, the following languages are available:
 const LANGUAGES = ['en', 'ru', 'de'];
 ```
 In this example, `de` stands for the newly added German language and should be replaced by an appropriate key.
-
-<!---provide the server path!--->
 
 2. Add the following line for the new language to the Task model in the [task model file](https://github.com/nbirillo/coding-assistant-server/blob/master/models/task/task.js). 
  ```
@@ -37,12 +37,10 @@ In this example, `de` stands for the newly added German language and should be r
  ```
  de: { type: String },
  ``` 
-7. Add texts in the new language to the following models using TaskTracker API:
-- Task
-- Data-item
-- Activity-tracker-item  
-- Settings
-- Gender
-- Country
-- Experience
-<!---add links--->
+7. Add texts in the new language to the following models using TaskTracker API or config files:
+- [[`/task`|API-Task]]
+- [[`/data-item`|API-Data-item]]
+- [[`/activity-tracker-item`|API-Activity-tracker-item]]
+- [[`/settings`|API-Settings]]
+- [[`/gender`|API-Gender]]
+- [[`/country`|API-Country]]

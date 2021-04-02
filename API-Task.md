@@ -6,13 +6,15 @@
   - [Response example](#response-example)
 - [Operations](#operations)
   - [Create a task](#create-a-task)
-  - [Get all tasks](#get-all-tasks)
-  - [Get the task](#get-the-task)
-  - [Delete the task](#delete-the-task)
+  - [Get tasks](#get-tasks)
+  - [Get a task](#get-a-task)
+  - [Delete a task](#delete-a-task)
 
 ## Description
 
-The `task` model is used to operate with programming tasks for [TaskTracker plugin](https://github.com/JetBrains-Research/task-tracker-plugin) users.
+The `task` model is used to manage programming tasks for the [TaskTracker plugin](https://github.com/JetBrains-Research/task-tracker-plugin) users.
+
+You can add, view, and remove programming tasks via API. Alternatively, you can change the tasks available to your students by editing your [tasks config file](https://github.com/JetBrains-Research/task-tracker-server/blob/master/configs/task-tracker-sources/tasks.js) directly and then regenerating the database.
 
 ### Model
 
@@ -148,7 +150,7 @@ Public fields of the task.
 ---
 
 
-### Get all tasks
+### Get tasks
 
 #### Operation
 
@@ -168,7 +170,7 @@ Array of tasks. Each task has the public fields of the task model.
 ---
 
 
-### Get the task
+### Get a task
 
 #### Operation
 
@@ -188,7 +190,7 @@ Public fields of the task.
 ---
 
 
-### Delete the task
+### Delete a task
 
 #### Operation
 

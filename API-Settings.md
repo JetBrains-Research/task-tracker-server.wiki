@@ -1,3 +1,5 @@
+# Manage interface texts
+
 ## Table of Contents
 
 - [Description](#description)
@@ -14,7 +16,7 @@
 
 Content for UI panels available in the [TaskTracker plugin](https://github.com/JetBrains-Research/task-tracker-plugin).
 
-You can add interface texts in a new language and/or change texts in existing languages.
+You can add interface texts in a new language and/or change texts in existing languages via API. Alternatively, you can change your interface texts by editing your [settings config file](https://github.com/JetBrains-Research/task-tracker-server/blob/master/configs/task-tracker-sources/settings.js) directly and then regenerating the database.
 
 ### Model
 
@@ -124,7 +126,7 @@ Endpoint | Method | Description
 ---   | --- | --- 
 `/api/settings`     | `POST`    | Create an instance (multilanguages set) of UI texts in the database.
 
-**Note**: You can create only _one_ instance of interface texts in the database per request. Alternatively, you can change your interface texts by editing your [settings config file](https://github.com/JetBrains-Research/task-tracker-server/blob/master/configs/task-tracker-sources/settings.js) directly and regenerating the database.
+**Note**: You can create only _one_ instance of interface texts in the database per request. 
 
 #### Request parameters
 

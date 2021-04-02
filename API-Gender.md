@@ -1,3 +1,5 @@
+# Manage gender denotations
+
 ## Table of Contents
 
 - [Description](#description)
@@ -13,7 +15,9 @@
  
 ## Description
  
-Genders for UI panels in different languages for the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin. `male` and `female` are already added, with labels (denotation) in English and Russian. 
+Genders for UI panels in different languages for the [TaskTracker plugin](https://github.com/JetBrains-Research/task-tracker-plugin). `male` and `female` are already added, with labels (denotation) in English and Russian. 
+
+You can add genders and change gender denotations in existing languages via API. Alternatively, you can change genders by editing your [genders config file](https://github.com/JetBrains-Research/task-tracker-server/blob/master/configs/task-tracker-sources/genders.js) directly and then regenerating the database.
 
 ### Model
 

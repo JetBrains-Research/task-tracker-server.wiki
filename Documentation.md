@@ -1,5 +1,3 @@
-## Pages
-
-Available pages:
-- [[Get languages|Documentation-Get-languages]]
-- [[Add a new language|Documentation-Add-a-new-language]]
+## Available pages
+- [[Modify plugin texts|Modify-plugin-texts]]
+- [[Set up interface languages|Documentation-Add-a-new-language]]

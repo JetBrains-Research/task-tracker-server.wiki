@@ -1,3 +1,5 @@
+# Store user activity logs
+
 ## Table of Contents
 
 - [Description](#description)
