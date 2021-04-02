@@ -12,7 +12,9 @@
   
 ## Description
 
-Content for UI panels in different languages for the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin.
+Content for UI panels available in the [TaskTracker plugin](https://github.com/JetBrains-Research/task-tracker-plugin).
+
+You can add interface texts in a new language and/or change texts in existing languages.
 
 ### Model
 
@@ -24,7 +26,7 @@ Field | Type | Description
 
 Field | Type | Description
 ---   | --- | --- 
----`...`       |  Array  | Interface texts in different languages. See a response example below.
+`...`       |  Array  | Interface texts in different languages. See a response example below.
 
 Available languages:
 
@@ -113,27 +115,25 @@ Available languages:
 ```
 
 ## Operations
-<!---clarify what this op allows to achieve in real life scenarios --->
+
 ### Create settings
 
 #### Operation
 
 Endpoint | Method | Description
 ---   | --- | --- 
-`/api/settings`     | `POST`    | Create --settings in the database.
+`/api/settings`     | `POST`    | Create an instance (multilanguages set) of UI texts in the database.
 
-**Note**: you can create only _one_ instance of the settings in the database per request---.
-<!--what instance? a set of texts for a language? >> add this step to "add a new lng--->
+**Note**: You can create only _one_ instance of interface texts in the database per request. Alternatively, you can change your interface texts by editing your [settings config file](https://github.com/JetBrains-Research/task-tracker-server/blob/master/configs/task-tracker-sources/settings.js) directly and regenerating the database.
 
 #### Request parameters
 
 Parameter | Type | Description
 ---   | --- | --- 
-`descriptions`     | Array    | ---Updated interface texts in different languages.
+`descriptions`     | Array    | Interface texts in different languages.
 
 #### Request example
 
-<!---what exactly happens here? a new lng added or text in existing lngs updated??--->
 
 ```
 {
@@ -238,7 +238,7 @@ Public fields of the settings.
 
 Endpoint | Method | Description
 ---   | --- | --- 
-`/api/settings`     | `DELETE`    | Delete all interface texts in different languages----.
+`/api/settings`     | `DELETE`    | Delete all interface texts in different languages.
 
 #### Request parameters 
 
