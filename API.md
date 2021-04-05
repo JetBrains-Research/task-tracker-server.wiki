@@ -2,7 +2,7 @@
 
 The default local base url is `localhost:3000` for the server and `localhost:27017` for the database.
 
-## Available models
+## Available endpoints and models
 
 - [[`language`|API-Get-languages]]
 - [[`task`|API-Task]]
@@ -11,3 +11,4 @@ The default local base url is `localhost:3000` for the server and `localhost:270
 - [[`settings`|API-Settings]]
 - [[`gender`|API-Gender]]
 - [[`country`|API-Country]]
+- [[`/api/data/download`|API-Download-user-files]]

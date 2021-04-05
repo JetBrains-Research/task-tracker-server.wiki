@@ -1,5 +1,3 @@
-# Set up interface languages
-
 In the default configuration, the following languages are available:
 
 - **en** - English
@@ -37,10 +35,10 @@ In this example, `de` stands for the newly added German language and should be r
  ```
  de: { type: String },
  ``` 
-7. Add texts in the new language to the following models using TaskTracker API or config files:
-- [[`/task`|API-Task]]
-- [[`/data-item`|API-Data-item]]
-- [[`/activity-tracker-item`|API-Activity-tracker-item]]
-- [[`/settings`|API-Settings]]
-- [[`/gender`|API-Gender]]
-- [[`/country`|API-Country]]
+7. Add texts in the new language to the following models using TaskTracker API or [[config files|Update-texts-and-tasks]]:
+- [[`task`|API-Task]]
+- [[`data-item`|API-Data-item]]
+- [[`activity-tracker-item`|API-Activity-tracker-item]]
+- [[`settings`|API-Settings]]
+- [[`gender`|API-Gender]]
+- [[`country`|API-Country]]

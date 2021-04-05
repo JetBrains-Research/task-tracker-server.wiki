@@ -1,5 +1,3 @@
-# Manage gender denotations
-
 ## Table of Contents
 
 - [Description](#description)
@@ -54,8 +52,6 @@ Available languages:
 ```
 
 ## Operations
-
-<!---how do I add labels in new languages to existing gender keys? first delete gender then post it with new labels?--->
 
 ### Create a gender
 

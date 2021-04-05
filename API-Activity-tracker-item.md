@@ -1,5 +1,3 @@
-# Store user activity logs
-
 ## Table of Contents
 
 - [Description](#description)
@@ -12,7 +10,7 @@
 
 ## Description
 
-The model stores Activity Tracker logs with user actions from associated [TaskTracker plugins](https://github.com/JetBrains-Research/task-tracker-plugin) in the database. First, the plugins GET the IDs of Activity Tracker logs (one per workstation) from the server, then the files are loaded in the database (POST).
+The model stores Activity Tracker logs with user actions from associated [TaskTracker plugins](https://github.com/JetBrains-Research/task-tracker-plugin) in the database. When the user clicks **Submit**, the plugin POSTs the Activity Tracker log and obtains its ID from the server, then POSTs the solution file(s)  with this `activityTrackerKey`. Activity Tracker and TaskTracker files are stored in the database as pairs. After sending, the user files on the workstation are purged and ready to register user activity data for another solution. 
 
 When sent to the TaskTracker server, Activity Tracker actions are filtered and include only those that were made when working with task files (automatically created by TaskTracker plugin); all paths, the username, and project name are removed. Then the Activity Tracker log on the user workstation is purged, and new subsequent actions are registered from scratch.
 
@@ -52,7 +50,7 @@ Parameter | Type | Description
 
 #### Response
 
-The external ID of the Activity Tracker log.
+The external ID of the submitted Activity Tracker log.
 
 #### Request example in Postman
 

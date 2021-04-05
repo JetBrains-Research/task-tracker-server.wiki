@@ -1,6 +1,6 @@
 - [[About|Home]]
 - [[Configuration|Configuration]]
-  - [[Modify plugin texts|Modify-plugin-texts]]
+  - [[Update texts and tasks|Update-texts-and-tasks]]
   - [[Set up interface languages|Add-a-new-language]]
 - [[API reference|API]]
   - [[List interface languages|API-Get-languages]]
@@ -10,3 +10,4 @@
   - [[Manage interface texts|API-Settings]]
   - [[Manage gender denotations|API-Gender]]
   - [[Manage country denotations|API-Country]]
+  - [[Download user files|API-Download-user-files]]

@@ -1,5 +1,3 @@
-# About TaskTracker
-
 TaskTracker is a toolkit for collecting and processing data of student activity during problem-solving. TaskTracker allows to
 - create and customize programming tasks 
 - distribute the tasks and collect results through plugins installed in user IDEs
@@ -14,9 +12,9 @@ TaskTracker has a client-server architecture:
 2. TaskTracker server allows to configure the database for the plugins remotely&mdash;for example, by updating the list of tasks&mdash;and to collect data in a centralized manner. Remote or local configuration is possible. 
 3. [Data post-processing and visualization modules](https://github.com/JetBrains-Research/task-tracker-post-processing) allow to perform basic analysis, also for different subsets of collected data:
 	- merging of activity logs and code snapshot files per task
-	- task scoring based on your test files <!---add link--->
+	- task scoring based on your test files
 	- filtering out of intermediate diffs by various criteria
-	- creating charts: distributions of participants and tasks, action sequences, score dynamics, etc. <!---verify--->
+	- creating charts: distributions of participants and tasks, action sequences, score dynamics, etc.
 
 ## Benefits
 

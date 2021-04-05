@@ -1,30 +1,25 @@
-# Store user solution snapshots
-
 ## Table of Contents
 
 - [Description](#description)
   - [Model](#model)
   - [Public fields](#public-fields)
 - [Operations](#operations)
-  - [Create a data item](#create-a-data-item)
-  - [Get all data items](#get-all-data-items)
-  - [Get the data item](#get-the-data-item)
+  - [Create a TaskTracker item](#create-a-TaskTracker-item)
+  - [Get TaskTracker items](#get-TaskTracker-items)
+  - [Get a TaskTracker item](#get-a-TaskTracker-item)
 
 ## Description
 
-The model stores _user files_--- on the server from the [TaskTracker](https://github.com/JetBrains-Research/task-tracker-plugin) plugin.
+The model stores code snapshots of user solutions from the [TaskTracker plugin](https://github.com/JetBrains-Research/task-tracker-plugin) in the database. When the user clicks **Submit**, the plugin POSTs the Activity Tracker log and obtains its ID from the server, then POSTs the solution file(s)  with this `activityTrackerKey`. Activity Tracker and TaskTracker files are stored in the database as pairs. After sending, the user files on the workstation are purged and ready to register user activity data for another solution.
 
 ### Model
 
 Field | Type | Description
 ---   | --- | ---
 `id` |  String | Internal MongoDB [ObjectId](https://docs.mongodb.com/manual/reference/method/ObjectId/).
-`externalDiId` |  Integer | External ID represented in public fields as `id`.---
-`codePath` |  String | Path to the _user file_ with----.
-`activityTrackerKey` |  String | External _activity-tracker ID_.---
-
-<!---is `externalDiId`  used in responses and queries (public fields) as `id`?
-what is user file? with solution snapshots?--->
+`externalDiId` |  Integer | External ID represented in public fields as `id`.
+`codePath` |  String | Path to the file with code snapshots.
+`activityTrackerKey` |  String | External ActivityTracker item ID.
 
 
 ### Public fields
@@ -32,34 +27,31 @@ what is user file? with solution snapshots?--->
 Field | Type | Description
 ---   | --- | ---
 `id` |  Integer | External ID.--
-`codePath` |  String | Path to the _code tracker file_. ---
-`activityTrackerKey` |  String | external activity-tracker-item ID.--- It can be `-1`, if the activity-tracker-item does not exist.
+`codePath` |  String | Path to the file with code snapshots.
+`activityTrackerKey` |  String | External ActivityTracker ID. Can be `-1`, if the `activity-tracker-item` does not exist.
 
 
 ## Operations
 
-### Create a data item
-<!---Does it mean upload a file from plugin on server?
-How do I save on the server all user files at once?-->
+### Create a TaskTracker item
 
 #### Operation
 
 Endpoint | Method | Description
 ---   | --- | --- 
-`/api/data-item`    | `POST` | Create a new data item in the database.
+`/api/data-item`    | `POST` | Save a TaskTracker file with code snapshots in the database.
 
 #### Request parameters
 
 Parameter | Type | Description
 ---   | --- | --- 
 `tasktracker`     | File    | TaskTracker file (in .csv format).
-`activityTrackerKey`     | Number    | activity-tracker-item external ID. Optional.
+`activityTrackerKey`     | Number    | `activity-tracker-item` external ID. Optional.
 
-<!---activity-tracker-item external id. where do i get it?--->
 
 #### Response
 
-The external ID of the data item.
+The external ID of the submitted TaskTracker file with code snapshots.
 
 #### Request example in Postman
 
@@ -68,15 +60,13 @@ The external ID of the data item.
 
 ---
 
-### Get all data items
-
-<!--- = download file(s) from the server?--->
+### Get TaskTracker items
 
 #### Operation
 
 Endpoint | Method | Description
 ---   | --- | --- 
-`/api/data-item/all`| `GET`  | Get all data items.
+`/api/data-item/all`| `GET`  | Get metadata for all TaskTracker files.
 
 
 #### Request parameters
@@ -85,17 +75,17 @@ Empty body.
 
 #### Response
 
-Array of data items. Each data item has the public fields of the data item model.
+List of TaskTracker files with metadata&mdash;public fields of the `data-item` model.
 
 ---
 
-### Get the data item
+### Get a TaskTracker item
 
 #### Operation
 
 Endpoint | Method | Description
 ---   | --- | --- 
-`/api/data-item/:id`| `GET`  | Get a data item by its external ID.
+`/api/data-item/:id`| `GET`  | Get metadata for a TaskTracker file by its external ID.
 
 #### Request parameters
 
@@ -103,5 +93,4 @@ Empty body.
 
 #### Response
 
-Public fields of the data item.
-
+Metadata for the respective TaskTracker file&mdash;public fields of the `data-item` model.

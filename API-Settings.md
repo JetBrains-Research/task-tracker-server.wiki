@@ -1,5 +1,3 @@
-# Manage interface texts
-
 ## Table of Contents
 
 - [Description](#description)

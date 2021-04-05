@@ -1,5 +1,3 @@
-# Manage country denotations
-
 ## Table of Contents
 
 - [Description](#description)
