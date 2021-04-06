@@ -1,4 +1,4 @@
-TaskTracker is a toolkit for collecting and processing data of student activity during problem-solving. TaskTracker allows to
+TaskTracker is a toolkit for collecting and processing data of student activity during problem solving. TaskTracker allows to
 - create and customize programming tasks 
 - distribute the tasks and collect results through plugins installed in user IDEs
 - store, process, and analyze the results.
